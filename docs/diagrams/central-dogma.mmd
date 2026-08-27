@@ -1,0 +1,9 @@
+flowchart LR
+    A[ДНК<br/>хранение информации] -->|транскрипция| B[мРНК<br/>копия гена]
+    B -->|трансляция<br/>рибосома| C[Белок]
+    C --> D[Признак или функция клетки]
+    A -->|репликация| E[Две копии ДНК]
+    classDef info fill:#e8eaff,stroke:#4c51bf,color:#1a205c;
+    classDef result fill:#dff3e4,stroke:#2f855a,color:#163b2a;
+    class A,B,E info;
+    class C,D result;
