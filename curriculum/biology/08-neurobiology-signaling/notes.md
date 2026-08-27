@@ -112,3 +112,9 @@ $$\mathrm{Лиганд \longrightarrow Димеризация\ RTK \longrightarr
 
 ---
 *Источники:* Kandel et al. "Principles of Neural Science" (6th ed.) · Purves et al. "Neuroscience" (6th ed.).
+
+## References
+
+[1]: https://openstax.org/details/books/biology-2e "OpenStax Biology 2e"
+[2]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[3]: https://www.nature.com/scitable/ "Nature Education: Scitable"

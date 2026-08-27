@@ -114,3 +114,10 @@ $$\mathrm{ДНК \overset{\text{Репликация}}{\underset{\text{}}{\right
 
 ---
 *Источники:* Watson et al. "Molecular Biology of the Gene" (7th ed.) · Alberts et al. "Molecular Biology of the Cell" (6th ed.).
+
+## References
+
+[1]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[2]: https://www.uniprot.org/ "UniProt Knowledgebase"
+[3]: https://reactome.org/ "Reactome Pathway Knowledgebase"
+[4]: https://www.rcsb.org/ "RCSB Protein Data Bank"

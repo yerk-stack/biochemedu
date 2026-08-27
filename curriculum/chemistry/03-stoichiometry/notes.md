@@ -102,3 +102,9 @@ $$\text{Итоговое ионное: } \mathrm{2MnO_4^- + 5C_2O_4^{2-} + 16H^+
 
 ---
 *Источники:* OpenStax Chemistry 2e (Ch. 3-4) · Skoog, West, Holler "Fundamentals of Analytical Chemistry".
+
+## References
+
+[1]: https://goldbook.iupac.org/ "IUPAC Gold Book"
+[2]: https://webbook.nist.gov/chemistry/ "NIST Chemistry WebBook"
+[3]: https://pubchem.ncbi.nlm.nih.gov/ "PubChem"

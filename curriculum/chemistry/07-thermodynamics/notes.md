@@ -116,3 +116,9 @@ $$\ln K_{eq} = -\frac{\Delta H^\circ}{R}\cdot\frac{1}{T} + \frac{\Delta S^\circ}
 
 ---
 *Источники:* Atkins "Physical Chemistry" · Nelson & Cox "Lehninger Principles of Biochemistry" (Ch. 13: Bioenergetics).
+
+## References
+
+[1]: https://goldbook.iupac.org/ "IUPAC Gold Book"
+[2]: https://webbook.nist.gov/chemistry/ "NIST Chemistry WebBook"
+[3]: https://pubchem.ncbi.nlm.nih.gov/ "PubChem"

@@ -74,3 +74,9 @@ $$I^- < Br^- < Cl^- < F^- < OH^- < \mathbf{H_2O} < NH_3 < en < NO_2^- < \mathbf{
 
 ---
 *Источники:* Miessler, Fischer, Tarr "Inorganic Chemistry" (Ch. 9-11) · Lippard & Berg "Principles of Bioinorganic Chemistry".
+
+## References
+
+[1]: https://goldbook.iupac.org/ "IUPAC Gold Book"
+[2]: https://webbook.nist.gov/chemistry/ "NIST Chemistry WebBook"
+[3]: https://pubchem.ncbi.nlm.nih.gov/ "PubChem"

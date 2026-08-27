@@ -124,3 +124,9 @@
 
 ---
 *Источники:* Griffiths et al. "Introduction to Genetic Analysis" (12th ed.) · Campbell Biology (Ch. 14-15).
+
+## References
+
+[1]: https://openstax.org/details/books/biology-2e "OpenStax Biology 2e"
+[2]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[3]: https://www.nature.com/scitable/ "Nature Education: Scitable"

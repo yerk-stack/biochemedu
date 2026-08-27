@@ -96,3 +96,9 @@ $$\text{Стерическое число } (N_{стерич}) = \text{Числ�
 
 ---
 *Источники:* OpenStax Chemistry 2e (Ch. 7-8) · Pauling "The Nature of the Chemical Bond".
+
+## References
+
+[1]: https://goldbook.iupac.org/ "IUPAC Gold Book"
+[2]: https://webbook.nist.gov/chemistry/ "NIST Chemistry WebBook"
+[3]: https://pubchem.ncbi.nlm.nih.gov/ "PubChem"

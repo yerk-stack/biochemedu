@@ -133,3 +133,10 @@ NADH \text{ (из 7 циклов)} & 7 \times 2.5\text{ АТФ} & 17.5\text{ А�
 
 ---
 *Источники:* Nelson & Cox "Lehninger Principles of Biochemistry" (Ch. 17, 21) · Devlin "Textbook of Biochemistry with Clinical Correlations".
+
+## References
+
+[1]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[2]: https://www.uniprot.org/ "UniProt Knowledgebase"
+[3]: https://reactome.org/ "Reactome Pathway Knowledgebase"
+[4]: https://www.rcsb.org/ "RCSB Protein Data Bank"

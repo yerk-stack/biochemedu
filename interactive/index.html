@@ -312,6 +312,8 @@
     .tag-chem { color: var(--accent-blue); background: color-mix(in srgb, var(--accent-blue) 13%, transparent); }
     .tag-biochem { color: var(--accent-purple); background: color-mix(in srgb, var(--accent-purple) 13%, transparent); }
     .tag-bio { color: var(--accent-green); background: color-mix(in srgb, var(--accent-green) 13%, transparent); }
+    .tag-biotech { color: var(--accent-amber); background: color-mix(in srgb, var(--accent-amber) 13%, transparent); }
+    .tag-bioinfo { color: var(--accent-rose); background: color-mix(in srgb, var(--accent-rose) 13%, transparent); }
     .card-question { max-width: 650px; margin: auto; color: var(--text-main); font-size: clamp(1.2rem, 2.8vw, 1.7rem); font-weight: 850; line-height: 1.28; text-align: center; }
     .card-answer { max-width: 650px; margin: auto; color: var(--text-soft); font-size: 1rem; line-height: 1.65; text-align: center; }
     .card-hint { color: var(--text-muted); font-size: 0.76rem; text-align: center; }
@@ -612,6 +614,8 @@
         <button type="button" class="filter-btn" data-card-filter="biochem" onclick="filterCards('biochem', this)">Биохимия</button>
         <button type="button" class="filter-btn" data-card-filter="chem" onclick="filterCards('chem', this)">Химия</button>
         <button type="button" class="filter-btn" data-card-filter="bio" onclick="filterCards('bio', this)">Биология</button>
+        <button type="button" class="filter-btn" data-card-filter="biotech" onclick="filterCards('biotech', this)">Биотехнология</button>
+        <button type="button" class="filter-btn" data-card-filter="bioinfo" onclick="filterCards('bioinfo', this)">Биоинформатика</button>
       </div>
       <div class="study-layout">
         <div class="study-card">
@@ -680,9 +684,9 @@
     </section>
 
     <section id="tab-navigator" class="tab-content" role="tabpanel" aria-labelledby="tab-button-navigator" tabindex="-1">
-      <div class="page-intro"><div><span class="eyebrow">Навигатор курса</span><h2>Найдите тему и продолжите исследование.</h2><p>Поиск работает по названиям, описаниям, направлениям и ключевым словам всех учебных модулей репозитория.</p></div><div class="intro-panel"><strong>Всего модулей</strong><span id="topic-total">23 учебных модуля по химии, биохимии и биологии.</span></div></div>
-      <div class="search-shell"><div class="search-wrap"><span class="search-mark" aria-hidden="true">⌕</span><label class="visually-hidden" for="search-box">Поиск по базе знаний</label><input type="search" class="search-input" id="search-box" placeholder="Например: гликолиз, ПЦР, орбитали, дрейф генов, энтальпия" oninput="filterTopics()"></div></div>
-      <div class="navigator-tools"><div class="filter-bar" role="group" aria-label="Фильтр тем"><button type="button" class="filter-btn active" data-topic-filter="all" onclick="filterTopicCategory('all', this)">Все направления</button><button type="button" class="filter-btn" data-topic-filter="chem" onclick="filterTopicCategory('chem', this)">Химия</button><button type="button" class="filter-btn" data-topic-filter="biochem" onclick="filterTopicCategory('biochem', this)">Биохимия</button><button type="button" class="filter-btn" data-topic-filter="bio" onclick="filterTopicCategory('bio', this)">Биология</button></div><span class="navigator-count" id="navigator-count" aria-live="polite">Показаны все модули</span></div>
+      <div class="page-intro"><div><span class="eyebrow">Навигатор курса</span><h2>Найдите тему и продолжите исследование.</h2><p>Поиск работает по названиям, описаниям, направлениям и ключевым словам всех учебных модулей репозитория.</p></div><div class="intro-panel"><strong>Всего модулей</strong><span id="topic-total">44 учебных модуля по химии, биохимии, биологии, биотехнологии и биоинформатике.</span></div></div>
+      <div class="search-shell"><div class="search-wrap"><span class="search-mark" aria-hidden="true">⌕</span><label class="visually-hidden" for="search-box">Поиск по базе знаний</label><input type="search" class="search-input" id="search-box" placeholder="Например: гликолиз, CRISPR, single-cell, AlphaFold, eDNA, спектроскопия" oninput="filterTopics()"></div></div>
+      <div class="navigator-tools"><div class="filter-bar" role="group" aria-label="Фильтр тем"><button type="button" class="filter-btn active" data-topic-filter="all" onclick="filterTopicCategory('all', this)">Все направления</button><button type="button" class="filter-btn" data-topic-filter="chem" onclick="filterTopicCategory('chem', this)">Химия</button><button type="button" class="filter-btn" data-topic-filter="biochem" onclick="filterTopicCategory('biochem', this)">Биохимия</button><button type="button" class="filter-btn" data-topic-filter="bio" onclick="filterTopicCategory('bio', this)">Биология</button><button type="button" class="filter-btn" data-topic-filter="biotech" onclick="filterTopicCategory('biotech', this)">Биотехнология</button><button type="button" class="filter-btn" data-topic-filter="bioinfo" onclick="filterTopicCategory('bioinfo', this)">Биоинформатика</button></div><span class="navigator-count" id="navigator-count" aria-live="polite">Показаны все модули</span></div>
       <div class="grid-3" id="topics-container"></div>
     </section>
   </main>
@@ -1023,7 +1027,14 @@
       { tag: 'Химия', category: 'chem', className: 'tag-chem', q: 'Что происходит с pH ацетатного буфера при добавлении небольшого количества кислоты?', a: 'Добавленные H⁺ связываются с ацетат-ионами и превращают часть A⁻ в HA. Отношение [A⁻]/[HA] меняется умеренно, поэтому pH снижается, но не резко.' },
       { tag: 'Биология', category: 'bio', className: 'tag-bio', q: 'Какие силы изменяют частоты аллелей в популяции?', a: 'Естественный отбор, мутация, миграция, генетический дрейф и неслучайное скрещивание. Закон Харди–Вайнберга описывает идеализированный случай, когда эти факторы отсутствуют.' },
       { tag: 'Биохимия', category: 'biochem', className: 'tag-biochem', q: 'Зачем нужен NAD⁺ в гликолизе?', a: 'NAD⁺ принимает электроны и водород при окислении глицеральдегид-3-фосфата. Без регенерации NAD⁺ этот этап остановится, поэтому в анаэробных условиях пируват восстанавливается до лактата.' },
-      { tag: 'Химия', category: 'chem', className: 'tag-chem', q: 'Как температура влияет на константу равновесия?', a: 'Температура изменяет Kₑq в соответствии с тепловым эффектом реакции. Повышение температуры смещает равновесие в эндотермическую сторону, а не просто ускоряет обе стороны одинаково.' }
+      { tag: 'Химия', category: 'chem', className: 'tag-chem', q: 'Как температура влияет на константу равновесия?', a: 'Температура изменяет Kₑq в соответствии с тепловым эффектом реакции. Повышение температуры смещает равновесие в эндотермическую сторону, а не просто ускоряет обе стороны одинаково.' },
+      { tag: 'Биотехнология', category: 'biotech', className: 'tag-biotech', q: 'Что означает цикл Design–Build–Test–Learn?', a: 'Это итеративный инженерный цикл: задать функцию, спроектировать систему, собрать ее, измерить работу и использовать данные для следующей версии. Каждая итерация должна сохранять параметры и критерии успеха.' },
+      { tag: 'Биотехнология', category: 'biotech', className: 'tag-biotech', q: 'Почему высокая edit rate не равна клинической эффективности?', a: 'Клинический эффект зависит также от доставки, клеточного контекста, нежелательных изменений, длительности действия, безопасности и измеримого клинического endpoint.' },
+      { tag: 'Биотехнология', category: 'biotech', className: 'tag-biotech', q: 'Чем biosafety отличается от biosecurity?', a: 'Biosafety снижает риск непреднамеренного воздействия и выброса, а biosecurity ограничивает потерю, кражу, неправильный доступ и злоупотребление материалами или данными.' },
+      { tag: 'Биоинформатика', category: 'bioinfo', className: 'tag-bioinfo', q: 'Почему coverage и depth — не одно и то же?', a: 'Coverage описывает, насколько область или геном представлен чтениями, а depth — сколько чтений приходится на конкретную позицию. Высокая глубина не устраняет систематические ошибки mapping или contamination.' },
+      { tag: 'Биоинформатика', category: 'bioinfo', className: 'tag-bioinfo', q: 'Что добавляет spatial transcriptomics к scRNA-seq?', a: 'Она сохраняет координатный контекст экспрессии в ткани. Однако spatial spot может содержать несколько клеток, поэтому соседство не доказывает прямое взаимодействие.' },
+      { tag: 'Биоинформатика', category: 'bioinfo', className: 'tag-bioinfo', q: 'Что показывает pLDDT в структурной модели?', a: 'Это локальная оценка уверенности для участка структуры. Она не доказывает правильность всего комплекса, oligomeric state, ligand pose или клеточного механизма.' },
+      { tag: 'Биоинформатика', category: 'bioinfo', className: 'tag-bioinfo', q: 'Какие данные нужны для воспроизводимого workflow?', a: 'Нужны версии входных данных и reference, параметры, код, версии инструментов и среды, metadata, промежуточные QC, критерии фильтрации и provenance.' }
     ];
     let currentCardIndex = 0;
     let filteredCards = [...flashcardsData];
@@ -1073,12 +1084,14 @@
     }
 
     function updateFlashcardProgress() {
-      const total = flashcardsData.length;
-      const reviewed = reviewedCards.size;
-      document.getElementById('fc-progress').style.width = `${(reviewed / total) * 100}%`;
+      const total = filteredCards.length;
+      const keys = filteredCards.map((card) => flashcardsData.indexOf(card));
+      const reviewed = keys.filter((key) => reviewedCards.has(key)).length;
+      const known = keys.filter((key) => knownCards.has(key)).length;
+      document.getElementById('fc-progress').style.width = `${total ? (reviewed / total) * 100 : 0}%`;
       document.getElementById('fc-reviewed').textContent = reviewed;
-      document.getElementById('fc-known').textContent = knownCards.size;
-      document.getElementById('fc-remaining').textContent = Math.max(0, total - knownCards.size);
+      document.getElementById('fc-known').textContent = known;
+      document.getElementById('fc-remaining').textContent = Math.max(0, total - known);
     }
 
     const quizQuestions = [
@@ -1178,7 +1191,28 @@
       { title: 'Экология и биосфера', category: 'bio', catLabel: 'Биология', path: '../curriculum/biology/05-ecology/notes.md', desc: 'Трофические сети, потоки энергии, биогеохимические циклы и сукцессии.', keywords: 'экология энергия цикл углерод азот сукцессия' },
       { title: 'Биотехнологии и генная инженерия', category: 'bio', catLabel: 'Биология', path: '../curriculum/biology/06-biotechnology/notes.md', desc: 'ПЦР, электрофорез, клонирование, CRISPR/Cas9 и секвенирование.', keywords: 'биотехнология ПЦР CRISPR клонирование секвенирование' },
       { title: 'Иммунология и защита организма', category: 'bio', catLabel: 'Биология', path: '../curriculum/biology/07-immunology/notes.md', desc: 'Врожденный и адаптивный иммунитет, антитела, T- и B-клетки, MHC.', keywords: 'иммунитет антитело антиген T клетка B клетка MHC' },
-      { title: 'Нейробиология и трансдукция сигналов', category: 'bio', catLabel: 'Биология', path: '../curriculum/biology/08-neurobiology-signaling/notes.md', desc: 'Потенциал действия, синапсы, GPCR и вторичные мессенджеры.', keywords: 'нейрон потенциал синапс GPCR cAMP сигнал' }
+      { title: 'Нейробиология и трансдукция сигналов', category: 'bio', catLabel: 'Биология', path: '../curriculum/biology/08-neurobiology-signaling/notes.md', desc: 'Потенциал действия, синапсы, GPCR и вторичные мессенджеры.', keywords: 'нейрон потенциал синапс GPCR cAMP сигнал' },
+      { title: 'Онтогенез и регенеративная биология', category: 'bio', catLabel: 'Биология', path: '../curriculum/biology/09-developmental-biology/notes.md', desc: 'Морфогены, клеточная судьба, Wnt/Notch/Hedgehog, organoids и lineage tracing.', keywords: 'развитие морфоген органоид стволовая клетка регенерация' },
+      { title: 'Микробиология, вирусология и микробиом', category: 'bio', catLabel: 'Биология', path: '../curriculum/biology/10-microbiology-virology-microbiome/notes.md', desc: 'Микробные сообщества, вирусные циклы, HGT, метагеномика и AMR.', keywords: 'микроб вирус микробиом метагеномика плазмида устойчивость' },
+      { title: 'Экология, климат и биоразнообразие', category: 'bio', catLabel: 'Биология', path: '../curriculum/biology/11-ecology-climate-conservation/notes.md', desc: 'Устойчивость экосистем, климатические связи, eDNA и охрана природы.', keywords: 'экология климат биоразнообразие eDNA GBIF устойчивость' },
+      { title: 'Аналитическая химия и спектроскопия', category: 'chem', catLabel: 'Химия', path: '../curriculum/chemistry/09-analytical-chemistry-spectroscopy/notes.md', desc: 'UV–Vis, fluorescence, IR, NMR, MS, chromatography и валидация.', keywords: 'аналитика спектроскопия UV Vis fluorescence IR NMR MS калибровка' },
+      { title: 'Электрохимия и биосенсоры', category: 'chem', catLabel: 'Химия', path: '../curriculum/chemistry/10-electrochemistry-biosensors/notes.md', desc: 'Уравнение Нернста, электроды, voltammetry, редокс и сенсоры.', keywords: 'электрохимия нернст электрод редокс биосенсор ток потенциал' },
+      { title: 'Медицинская химия и молекулярный дизайн', category: 'chem', catLabel: 'Химия', path: '../curriculum/chemistry/11-medicinal-chemistry-molecular-design/notes.md', desc: 'SAR, pKa/logP, ADME, pharmacophores и структурные гипотезы.', keywords: 'medicinal chemistry лекарство SAR ADME logP pKa docking' },
+      { title: 'Клеточный сигналинг и регуляторные сети', category: 'biochem', catLabel: 'Биохимия', path: '../curriculum/biochemistry/08-signal-transduction-regulatory-networks/notes.md', desc: 'GPCR, RTK, cAMP, Ca²⁺, JAK–STAT, NF-κB и обратные связи.', keywords: 'сигналинг GPCR RTK cAMP кальций JAK STAT NF-kB сеть' },
+      { title: 'Метаболомика и системная биология', category: 'biochem', catLabel: 'Биохимия', path: '../curriculum/biochemistry/09-metabolomics-systems-biology/notes.md', desc: 'Flux, isotope tracing, targeted/untargeted analysis, QC и FDR.', keywords: 'метаболомика flux изотоп tracing LC-MS NMR FDR система' },
+      { title: 'Протеомика и структурная биология', category: 'biochem', catLabel: 'Биохимия', path: '../curriculum/biochemistry/10-proteomics-structural-biology/notes.md', desc: 'MS/MS, PTM, белковые комплексы, cryo-EM, NMR и confidence.', keywords: 'протеомика MS MS2 PTM cryo EM NMR комплекс белок' },
+      { title: 'Эпигенетика и эпитранскриптомика', category: 'biochem', catLabel: 'Биохимия', path: '../curriculum/biochemistry/11-epigenetics-epitranscriptomics/notes.md', desc: 'Хроматин, writers/erasers/readers, ATAC-seq и RNA modifications.', keywords: 'эпигенетика хроматин methylation histone ATAC-seq m6A RNA' },
+      { title: 'Синтетическая биология и DBTL', category: 'biotech', catLabel: 'Биотехнология', path: '../curriculum/biotechnology/01-synthetic-biology-design-build-test/notes.md', desc: 'Specify–Design–Build–Test–Learn, genetic parts, modeling и безопасный дизайн.', keywords: 'синтетическая биология DBTL design build test learn genetic circuit' },
+      { title: 'Редактирование генома и генная терапия', category: 'biotech', catLabel: 'Биотехнология', path: '../curriculum/biotechnology/02-genome-editing-gene-therapy/notes.md', desc: 'CRISPR, base/prime editing, доставка, off-target и контроль качества.', keywords: 'CRISPR gene editing Cas9 base editing prime therapy off-target' },
+      { title: 'Биопроцессы и промышленная биотехнология', category: 'biotech', catLabel: 'Биотехнология', path: '../curriculum/biotechnology/03-bioprocessing-industrial-biotech/notes.md', desc: 'Batch/fed-batch, scale-up, oxygen transfer, downstream и PAT.', keywords: 'биопроцесс ферментация fed-batch scale-up GMP downstream PAT' },
+      { title: 'Вакцины, biologics и клеточная терапия', category: 'biotech', catLabel: 'Биотехнология', path: '../curriculum/biotechnology/04-vaccines-biologics-cell-therapy/notes.md', desc: 'Платформы вакцин, QC, potency, моноклональные антитела и клеточные продукты.', keywords: 'вакцина biologics антитело клеточная терапия quality potency QC' },
+      { title: 'Растительная и экологическая биотехнология', category: 'biotech', catLabel: 'Биотехнология', path: '../curriculum/biotechnology/05-plant-environmental-biotech/notes.md', desc: 'Селекция, plant biotech, биоремедиация, фитосанация и оценка экориска.', keywords: 'растение биоремедиация фитосанация селекция экологический риск' },
+      { title: 'Биобезопасность, биозащита и биоэтика', category: 'biotech', catLabel: 'Биотехнология', path: '../curriculum/biotechnology/06-biosafety-biosecurity-ethics/notes.md', desc: 'Risk assessment, containment, dual-use, приватность и ответственная наука.', keywords: 'biosafety biosecurity биоэтика dual use риск containment privacy' },
+      { title: 'Последовательности, базы данных и аннотация', category: 'bioinfo', catLabel: 'Биоинформатика', path: '../curriculum/bioinformatics/01-sequence-analysis-databases/notes.md', desc: 'FASTA/FASTQ, quality, BLAST, alignment, UniProt, InterPro и GO.', keywords: 'FASTA FASTQ качество BLAST alignment база аннотация UniProt' },
+      { title: 'NGS и анализ генетических вариантов', category: 'bioinfo', catLabel: 'Биоинформатика', path: '../curriculum/bioinformatics/02-ngs-variant-analysis/notes.md', desc: 'FASTQ→VCF, QC, mapping, depth, germline/somatic и annotation.', keywords: 'NGS variant VCF FASTQ coverage depth mapping germline somatic' },
+      { title: 'Transcriptomics, single-cell и spatial omics', category: 'bioinfo', catLabel: 'Биоинформатика', path: '../curriculum/bioinformatics/03-transcriptomics-single-cell-spatial/notes.md', desc: 'RNA-seq, expression matrix, clustering, batch correction и пространственный контекст.', keywords: 'RNA-seq transcriptomics single-cell spatial clustering batch trajectory' },
+      { title: 'Структурная биоинформатика и AI', category: 'bioinfo', catLabel: 'Биоинформатика', path: '../curriculum/bioinformatics/04-structural-bioinformatics-ai/notes.md', desc: 'PDB, AlphaFold, pLDDT, PAE, комплексы, docking и protein design.', keywords: 'PDB AlphaFold AI структура protein design docking pLDDT PAE' },
+      { title: 'Воспроизводимые workflow и данные', category: 'bioinfo', catLabel: 'Биоинформатика', path: '../curriculum/bioinformatics/05-reproducible-workflows-data-stewardship/notes.md', desc: 'Git, environments, FAIR, provenance, Galaxy и статистическая отчетность.', keywords: 'reproducibility workflow Git FAIR provenance Galaxy data environment' }
     ];
 
     function renderTopics(list) {
@@ -1191,7 +1225,7 @@
       list.forEach((topic) => {
         const article = document.createElement('article');
         article.className = 'card topic-card';
-        const tagClass = topic.category === 'chem' ? 'tag-chem' : topic.category === 'biochem' ? 'tag-biochem' : 'tag-bio';
+        const tagClass = topic.category === 'chem' ? 'tag-chem' : topic.category === 'biochem' ? 'tag-biochem' : topic.category === 'biotech' ? 'tag-biotech' : topic.category === 'bioinfo' ? 'tag-bioinfo' : 'tag-bio';
         article.innerHTML = `<span class="card-tag ${tagClass}">${topic.catLabel}</span><h3 class="topic-title"></h3><p class="topic-desc"></p><a class="btn btn-secondary" href="${topic.path}">Читать конспект</a>`;
         article.querySelector('.topic-title').textContent = topic.title;
         article.querySelector('.topic-desc').textContent = topic.desc;
@@ -1229,7 +1263,7 @@
       updateCardUI();
       renderQuiz();
       renderTopics(topicsData);
-      document.getElementById('topic-total').textContent = `${topicsData.length} учебных модуля по химии, биохимии и биологии.`;
+      document.getElementById('topic-total').textContent = `${topicsData.length} учебных модулей по пяти направлениям.`;
     }
 
     window.addEventListener('hashchange', activateHashTab);

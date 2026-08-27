@@ -144,3 +144,10 @@ $$\begin{array}{|l|l|c|}
 
 ---
 *Источники:* Nelson & Cox "Lehninger Principles of Biochemistry" (Ch. 14-16) · Voet, Voet, Pratt "Fundamentals of Biochemistry".
+
+## References
+
+[1]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[2]: https://www.uniprot.org/ "UniProt Knowledgebase"
+[3]: https://reactome.org/ "Reactome Pathway Knowledgebase"
+[4]: https://www.rcsb.org/ "RCSB Protein Data Bank"

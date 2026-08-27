@@ -98,3 +98,9 @@ $$\mathrm{-C(=O)-NH- \longleftrightarrow -C(O^-)=N^+H-}$$
 
 ---
 *Источники:* Clayden, Greeves, Warren "Organic Chemistry" (2nd ed.) · Vollhardt & Schore "Organic Chemistry: Structure and Function".
+
+## References
+
+[1]: https://goldbook.iupac.org/ "IUPAC Gold Book"
+[2]: https://webbook.nist.gov/chemistry/ "NIST Chemistry WebBook"
+[3]: https://pubchem.ncbi.nlm.nih.gov/ "PubChem"

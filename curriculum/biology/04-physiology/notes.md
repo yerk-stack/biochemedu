@@ -110,3 +110,9 @@ $$\mathrm{Ангиотензиноген \overset{\text{Ренин}}{\longrighta
 
 ---
 *Источники:* Hall & Guyton "Textbook of Medical Physiology" (14th ed.) · Boron & Boulpaep "Medical Physiology" (3rd ed.).
+
+## References
+
+[1]: https://openstax.org/details/books/biology-2e "OpenStax Biology 2e"
+[2]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[3]: https://www.nature.com/scitable/ "Nature Education: Scitable"

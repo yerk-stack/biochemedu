@@ -109,3 +109,9 @@ $$\beta = \frac{dC_b}{dpH} = -\frac{dC_a}{dpH}$$
 
 ---
 *Источники:* OpenStax Chemistry 2e (Ch. 14) · Nelson & Cox "Lehninger Principles of Biochemistry" (Ch. 2).
+
+## References
+
+[1]: https://goldbook.iupac.org/ "IUPAC Gold Book"
+[2]: https://webbook.nist.gov/chemistry/ "NIST Chemistry WebBook"
+[3]: https://pubchem.ncbi.nlm.nih.gov/ "PubChem"

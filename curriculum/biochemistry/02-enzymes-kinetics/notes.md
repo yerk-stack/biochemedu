@@ -117,3 +117,10 @@ $$\begin{array}{|l|c|c|c|l|}
 
 ---
 *Источники:* Nelson & Cox "Lehninger Principles of Biochemistry" (Ch. 6: Enzymes) · Fersht "Structure and Mechanism in Protein Science".
+
+## References
+
+[1]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[2]: https://www.uniprot.org/ "UniProt Knowledgebase"
+[3]: https://reactome.org/ "Reactome Pathway Knowledgebase"
+[4]: https://www.rcsb.org/ "RCSB Protein Data Bank"

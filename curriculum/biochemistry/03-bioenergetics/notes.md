@@ -135,3 +135,10 @@ $$\mathrm{L\text{-Малат} + NAD^+ \rightleftharpoons Оксалоацета�
 
 ---
 *Источники:* Nelson & Cox "Lehninger Principles of Biochemistry" (Ch. 13) · Nicholls & Ferguson "Bioenergetics 4".
+
+## References
+
+[1]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[2]: https://www.uniprot.org/ "UniProt Knowledgebase"
+[3]: https://reactome.org/ "Reactome Pathway Knowledgebase"
+[4]: https://www.rcsb.org/ "RCSB Protein Data Bank"

@@ -140,3 +140,10 @@ $$\mathrm{\overset{(+1)}{H_3N^+-CH(R)-COOH} \underset{+H^+}{\overset{-H^+ (pK_1)
 
 ---
 *Источники:* Nelson & Cox "Lehninger Principles of Biochemistry" (Ch. 3-4) · Berg, Tymoczko, Stryer "Biochemistry" (Ch. 2-3).
+
+## References
+
+[1]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[2]: https://www.uniprot.org/ "UniProt Knowledgebase"
+[3]: https://reactome.org/ "Reactome Pathway Knowledgebase"
+[4]: https://www.rcsb.org/ "RCSB Protein Data Bank"

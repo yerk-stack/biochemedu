@@ -118,3 +118,9 @@ $$\begin{array}{|l|c|c|}
 
 ---
 *Источники:* Begon, Townsend, Harper "Ecology: From Individuals to Ecosystems" · Campbell Biology (Ch. 53-56).
+
+## References
+
+[1]: https://openstax.org/details/books/biology-2e "OpenStax Biology 2e"
+[2]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[3]: https://www.nature.com/scitable/ "Nature Education: Scitable"

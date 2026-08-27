@@ -116,3 +116,9 @@ $$aA + bB \rightleftharpoons cC + dD \implies K_c = \frac{[C]^c [D]^d}{[A]^a [B]
 
 ---
 *Источники:* Atkins, de Paula "Physical Chemistry" · OpenStax Chemistry 2e (Ch. 12, 13).
+
+## References
+
+[1]: https://goldbook.iupac.org/ "IUPAC Gold Book"
+[2]: https://webbook.nist.gov/chemistry/ "NIST Chemistry WebBook"
+[3]: https://pubchem.ncbi.nlm.nih.gov/ "PubChem"

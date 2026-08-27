@@ -116,3 +116,9 @@ $$\chi^2 = \sum \frac{(O_i - E_i)^2}{E_i}, \quad df = k - 1 - m = 3 - 1 - 1 = 1$
 
 ---
 *Источники:* Futuyma & Kirkpatrick "Evolution" (4th ed.) · Campbell Biology (Ch. 21-23).
+
+## References
+
+[1]: https://openstax.org/details/books/biology-2e "OpenStax Biology 2e"
+[2]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[3]: https://www.nature.com/scitable/ "Nature Education: Scitable"

@@ -132,3 +132,10 @@ $$\Delta p = \Delta \psi - \left(\frac{2.303 RT}{F}\right)\Delta pH \approx \Del
 
 ---
 *Источники:* Nelson & Cox "Lehninger Principles of Biochemistry" (Ch. 19) · Nicholls & Ferguson "Bioenergetics 4".
+
+## References
+
+[1]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[2]: https://www.uniprot.org/ "UniProt Knowledgebase"
+[3]: https://reactome.org/ "Reactome Pathway Knowledgebase"
+[4]: https://www.rcsb.org/ "RCSB Protein Data Bank"

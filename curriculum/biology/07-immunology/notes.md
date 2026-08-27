@@ -94,3 +94,9 @@ T-лимфоциты не способны связывать нативный �
 
 ---
 *Источники:* Janeway's Immunobiology (9th ed.) · Abbas, Lichtman, Pillai "Cellular and Molecular Immunology" (10th ed.).
+
+## References
+
+[1]: https://openstax.org/details/books/biology-2e "OpenStax Biology 2e"
+[2]: https://www.ncbi.nlm.nih.gov/books/ "NCBI Bookshelf"
+[3]: https://www.nature.com/scitable/ "Nature Education: Scitable"
