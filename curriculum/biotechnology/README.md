@@ -9,6 +9,8 @@
 3. [Биопроцессы и промышленная биотехнология](03-bioprocessing-industrial-biotech/notes.md) — штамм, среда, ферментация, scale-up, downstream и PAT.
 4. [Вакцины, биопрепараты и клеточные продукты](04-vaccines-biologics-cell-therapy/notes.md) — антиген, платформа, QC, биомаркеры, производственная воспроизводимость и регуляторный путь.
 5. [Растительная и экологическая биотехнология](05-plant-environmental-biotech/notes.md) — селекция, трансформация, биоремедиация, биосенсоры и оценка экосистемного риска.
+
+7. [Quality by Design и качество биопроизводства](07-quality-by-design-biomanufacturing/notes.md) — QTPP, CQA, CPP, PAT, validation, GMP и lifecycle thinking.
 6. [Биобезопасность, биозащита и биоэтика](06-biosafety-biosecurity-ethics/notes.md) — риск-ориентированный подход, containment, dual-use, приватность и ответственное инновационное управление.
 
 ## Связанные направления

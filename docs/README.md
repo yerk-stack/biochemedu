@@ -6,21 +6,22 @@
 
 - [Учебный маршрут](study-guide.md) — пять траекторий: фундаментальная, молекулярная, биотехнологическая, биоинформатическая и экологическая.
 - [Ресурсы](resources.md) — учебники, базы данных, курсы, инструменты и правила проверки внешних материалов.
-- [Актуальные источники](research-sources.md) — источники, использованные при расширении программы и проверенные 27 августа 2026 года.
+- [Актуальные источники](research-sources.md) — базовая provenance-карта для первого расширения.
+- [Источники второго расширения](research-sources-v2.md) — OpenStax, Bio OER, SciComp for Chemists, CAChemE Learn, ML for Chemistry и discovery-практики; проверены 27 августа 2026 года.
 - [Глоссарий](glossary.md) — ключевые термины химии, биохимии и биологии.
 - [Диаграммы](diagrams/) — редактируемые исходники и визуальные схемы процессов.
 
 ## Карта curriculum
 
-Полная карта с 44 модулями находится в [curriculum/README.md](../curriculum/README.md). Пять направлений курса:
+Полная карта с 53 модулями находится в [curriculum/README.md](../curriculum/README.md). Пять направлений курса:
 
 | Направление | Содержание |
 |---|---|
-| Химия | атом, связь, растворы, органика, кинетика, термодинамика, аналитика, электрохимия и medicinal chemistry |
-| Биохимия | белки, ферменты, метаболизм, сигналинг, metabolomics, proteomics и эпигенетика |
-| Биология | клетка, генетика, развитие, микробиом, иммунитет, нейробиология, экология и климат |
-| Биотехнология | DBTL, gene editing, биопроцессы, biologics, environmental biotech и biosafety |
-| Биоинформатика | sequence analysis, NGS, transcriptomics, single-cell/spatial, structural AI и reproducibility |
+| Химия | атом, связь, растворы, органика, кинетика, термодинамика, аналитика, электрохимия, medicinal chemistry, Python, ML и simulations |
+| Биохимия | белки, ферменты, метаболизм, сигналинг, metabolomics, proteomics, эпигенетика и chemical biology assays |
+| Биология | клетка, генетика, развитие, микробиом, иммунитет, нейробиология, экология, климат, quantitative biology и microscopy |
+| Биотехнология | DBTL, CRISPR, биопроцессы, biologics, environmental biotech, biosafety и Quality by Design |
+| Биоинформатика | sequence analysis, NGS, variants, transcriptomics, single-cell/spatial, structural AI, statistics и multi-omics |
 
 ## Проектирование и развитие
 

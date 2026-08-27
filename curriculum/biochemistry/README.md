@@ -11,6 +11,12 @@
 5. [05. Окислительное фосфорилирование и цепь переноса электронов](05-oxidative-phosphorylation/notes.md) — комплексы I–IV, Q-цикл, Δp и АТФ-синтаза.
 6. [06. Липиды и липидный метаболизм](06-lipid-metabolism/notes.md) — липопротеины, карнитиновый челнок, β-окисление, кетогенез и липогенез.
 7. [07. Нуклеиновые кислоты и основы молекулярной генетики](07-nucleic-acids-molecular-biology/notes.md) — ДНК/РНК, репликация, транскрипция, трансляция и эпигенетика.
+
+8. [08. Клеточный сигналинг и регуляторные сети](08-signal-transduction-regulatory-networks/notes.md) — GPCR, RTK, Ca²⁺, JAK–STAT, NF-κB и feedback.
+9. [09. Метаболомика и системная биология](09-metabolomics-systems-biology/notes.md) — flux, isotope tracing, LC-MS/NMR, QC и FDR.
+10. [10. Протеомика и структурная биология](10-proteomics-structural-biology/notes.md) — MS/MS, PTM, cryo-EM, NMR и confidence.
+11. [11. Эпигенетика и эпитранскриптомика](11-epigenetics-epitranscriptomics/notes.md) — chromatin, writers/erasers/readers, ATAC-seq и RNA modifications.
+12. [12. Химическая биология и дизайн assays](12-chemical-biology-assay-design/notes.md) — probes, controls, dose–response и orthogonal validation.
 8. [08. Клеточный сигналинг и регуляторные сети](08-signal-transduction-regulatory-networks/notes.md) — GPCR, RTK, cAMP, Ca²⁺, JAK–STAT, NF-κB и feedback.
 9. [09. Метаболомика и системная биология](09-metabolomics-systems-biology/notes.md) — targeted/untargeted analysis, flux, isotope tracing, QC и FDR.
 10. [10. Протеомика и структурная биология](10-proteomics-structural-biology/notes.md) — MS/MS, PTM, complexes, cryo-EM, NMR и confidence.

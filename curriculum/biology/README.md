@@ -16,6 +16,9 @@
 10. [10. Микробиология, вирусология и микробиом](10-microbiology-virology-microbiome/notes.md) — микробные сообщества, вирусные циклы, горизонтальный перенос, метагеномика и антимикробная устойчивость.
 11. [11. Экология, климат и сохранение биоразнообразия](11-ecology-climate-conservation/notes.md) — климатическая система, устойчивость, eDNA, GBIF, мониторинг и природоохранные решения.
 
+
+12. [12. Количественная биология и дизайн эксперимента](12-quantitative-biology-experimental-design/notes.md) — variables, replication, randomization, bias, effect size и uncertainty.
+13. [13. Микроскопия и количественная визуализация](13-microscopy-cell-imaging/notes.md) — resolution, fluorescence, SNR, segmentation и image QC.
 ## Связи и практика
 
 Биология связывается с [биохимией](../biochemistry/README.md), [биотехнологией](../biotechnology/README.md) и [биоинформатикой](../bioinformatics/README.md). В качестве практики используйте [интерактивную лабораторию](../../interactive/index.html) и [банк заданий](../../assessments/README.md).

@@ -12,6 +12,13 @@
 6. [06. Химическая кинетика и термодинамическое равновесие](06-kinetics-equilibrium/notes.md) — порядки реакций, Arrhenius, катализ, Kc/Kp и Le Châtelier.
 7. [07. Химическая термодинамика и свободная энергия](07-thermodynamics/notes.md) — законы термодинамики, ΔH, ΔS, ΔG, закон Гесса и K_eq.
 8. [08. Комплексные соединения и бионеорганическая химия](08-coordination-chemistry/notes.md) — хелаты, кристаллическое поле, металлоферменты, гемоглобин и цисплатин.
+
+9. [09. Аналитическая химия и спектроскопия](09-analytical-chemistry-spectroscopy/notes.md) — UV–Vis, fluorescence, IR, NMR, MS, chromatography и validation.
+10. [10. Электрохимия и биосенсоры](10-electrochemistry-biosensors/notes.md) — уравнение Нернста, электроды, voltammetry, редокс и sensors.
+11. [11. Медицинская химия и molecular design](11-medicinal-chemistry-molecular-design/notes.md) — SAR, pKa/logP, ADME и pharmacophores.
+12. [12. Научные вычисления для химиков](12-scientific-computing-for-chemists/notes.md) — Python, Jupyter, Pandas, plotting, uncertainty и provenance.
+13. [13. Машинное обучение в химии](13-machine-learning-for-chemistry/notes.md) — descriptors, split strategy, leakage, metrics, uncertainty и applicability domain.
+14. [14. Симуляции физической химии](14-physical-chemistry-simulations/notes.md) — kinetics, numerical methods, Maxwell–Boltzmann, Van der Waals и parameter sweeps.
 9. [09. Аналитическая химия и спектроскопия](09-analytical-chemistry-spectroscopy/notes.md) — UV–Vis, fluorescence, IR, NMR, MS, chromatography, calibration и validation.
 10. [10. Электрохимия, редокс-системы и биосенсоры](10-electrochemistry-biosensors/notes.md) — Нернст, электроды, voltammetry, biosensor design и связь с биоэнергетикой.
 11. [11. Медицинская химия и молекулярный дизайн](11-medicinal-chemistry-molecular-design/notes.md) — SAR, pKa/logP, ADME, pharmacophores, docking и protein structure hypotheses.

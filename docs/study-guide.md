@@ -48,4 +48,4 @@
 
 ## Дополнительные материалы
 
-Карта из 44 модулей находится в [curriculum/README.md](../curriculum/README.md). Источники, использованные для актуализации программы, собраны в [docs/research-sources.md](research-sources.md). Подборка учебников, баз данных и инструментов находится в [docs/resources.md](resources.md). Для тренировки используйте [интерактивную лабораторию](../interactive/index.html), а для задач — [банк assessments](../assessments/README.md).
+Карта из 53 модулей находится в [curriculum/README.md](../curriculum/README.md). Источники первого расширения собраны в [docs/research-sources.md](research-sources.md), а материалы второго расширения — в [docs/research-sources-v2.md](research-sources-v2.md). Подборка учебников, баз данных и инструментов находится в [docs/resources.md](resources.md). Для тренировки используйте [интерактивную лабораторию](../interactive/index.html), а для задач — [банк assessments](../assessments/README.md).

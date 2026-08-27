@@ -8,6 +8,9 @@
 2. [NGS и анализ вариантов](02-ngs-variant-analysis/notes.md) — QC, mapping, calling, filtering, population frequency и clinical interpretation.
 3. [Transcriptomics, single-cell и spatial omics](03-transcriptomics-single-cell-spatial/notes.md) — RNA-seq, expression matrix, clustering, batch correction, trajectories и spatial context.
 4. [Структурная биоинформатика и AI](04-structural-bioinformatics-ai/notes.md) — PDB, AlphaFold, confidence, complexes, docking hypotheses и protein design.
+
+6. [Визуализация и статистика биоданных](06-data-visualization-statistics/notes.md) — exploratory plots, PCA, effect size, FDR, batch и reproducible reporting.
+7. [Интеграция multi-omics данных](07-multi-omics-integration/notes.md) — genomics, epigenomics, transcriptomics, proteomics, metabolomics и sample harmonization.
 5. [Воспроизводимые workflow и управление данными](05-reproducible-workflows-data-stewardship/notes.md) — Unix, Git, environments, FAIR, provenance, Galaxy и статистическая отчетность.
 
 ## Минимальный стек ученика

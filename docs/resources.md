@@ -1,6 +1,6 @@
 # Учебные ресурсы, базы данных и инструменты
 
-Этот справочник дополняет 44 модуля curriculum открытыми учебными материалами, справочными базами и инструментами. Проверяйте дату обновления и лицензию конкретного ресурса перед переиспользованием.
+Этот справочник дополняет 53 модуля curriculum открытыми учебными материалами, справочными базами и инструментами. Проверяйте дату обновления и лицензию конкретного ресурса перед переиспользованием.
 
 ## Фундаментальные учебники и руководства
 
@@ -46,6 +46,19 @@
 - **[Bioconductor](https://www.bioconductor.org/)** — R-пакеты для genomics, transcriptomics и statistical analysis.
 - **[Rosalind](https://rosalind.info/)** — задачи по алгоритмам и вычислительной биологии.
 - **[iGEM](https://www.igem.org/)** — проекты и образовательные материалы по synthetic biology; любые wet-lab активности выполняются только под надзором.
+
+## OER, computational chemistry и teaching repositories
+
+| Ресурс | Лучшее применение | Как использовать |
+|---|---|---|
+| [OpenStax Biology bundle](https://github.com/openstax/osbooks-biology-bundle) | общая биология, chemistry of life, anatomy и microbiology | читать и ссылаться на главы; материалы CC BY-NC-SA требуют attribution, NonCommercial и ShareAlike |
+| [learn-biology](https://github.com/davbl/learn-biology) | directory по molecular biology, genetics, biotech и synthetic biology | использовать как discovery map; лицензию каждого внешнего ресурса проверять отдельно |
+| [Bio OER](https://openlab.citytech.cuny.edu/bio-oer/) | вводная biology lab: microscopy, chromatography, pH, proteins, DNA, electrophoresis, PCR и Hardy–Weinberg | адаптировать последовательность безопасных virtual activities с attribution CC BY-NC-SA |
+| [Scientific Computing for Chemists](https://github.com/weisscharlesj/SciCompforChemists) | Python/Jupyter для химических данных, spectra, simulations, RDKit и Biopython | направлять к главам и создавать собственные exercises; instructor answer keys не копировать |
+| [CAChemE Learn](https://github.com/CAChemE/learn) | physical chemistry и process engineering simulations | использовать parameter-sweep идеи; репозиторий заявляет MIT |
+| [Interactive Physical Chemistry Notebooks](https://github.com/Abravene/Python-Notebooks-for-Physical-Chemistry) | kinetics, Maxwell–Boltzmann, Van der Waals и numerical/analytical comparison | давать browser-based practice; перед копированием проверить license каждого notebook |
+| [ML for Chemistry](https://github.com/Edinburgh-Chemistry-Teaching/ML-for-Chemistry) | лекции и workshop по машинному обучению для chemistry | использовать как CC-BY-4.0 модель sequence: lecture → notebook → critique |
+| [GitHub chemistry-education topic](https://github.com/topics/chemistry-education) | поиск новых simulators, notes, datasets и educational apps | использовать только как discovery feed с ручной проверкой качества и лицензии |
 
 ## Инструменты
 
